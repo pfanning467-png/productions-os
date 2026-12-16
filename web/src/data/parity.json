@@ -1,0 +1,1028 @@
+{
+ "qc": [
+  {
+   "id": "PRJ-3101",
+   "score": 91.5,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3102",
+   "score": 95.9,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3103",
+   "score": 94.5,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3104",
+   "score": 93.0,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3105",
+   "score": 93.4,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3106",
+   "score": 91.1,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3107",
+   "score": 92.2,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3108",
+   "score": 100.0,
+   "lane": "auto_deliver"
+  },
+  {
+   "id": "PRJ-3109",
+   "score": 99.4,
+   "lane": "auto_deliver"
+  },
+  {
+   "id": "PRJ-3110",
+   "score": 98.8,
+   "lane": "auto_deliver"
+  },
+  {
+   "id": "PRJ-3111",
+   "score": 95.0,
+   "lane": "human_review"
+  },
+  {
+   "id": "PRJ-3112",
+   "score": 99.0,
+   "lane": "auto_deliver"
+  }
+ ],
+ "dispatch": [
+  {
+   "id": "PRJ-3101",
+   "top": [
+    {
+     "producer": "P-005",
+     "name": "Bruno Costa",
+     "tier": "Tier 1",
+     "score": 76.4
+    },
+    {
+     "producer": "P-004",
+     "name": "Hana Rao",
+     "tier": "VIP",
+     "score": 75.4
+    },
+    {
+     "producer": "P-001",
+     "name": "Mateo Mehta",
+     "tier": "VIP",
+     "score": 74.1
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3102",
+   "top": [
+    {
+     "producer": "P-011",
+     "name": "Sven Kowalska",
+     "tier": "Tier 1",
+     "score": 70.5
+    },
+    {
+     "producer": "P-012",
+     "name": "Elif Wójcik",
+     "tier": "VIP",
+     "score": 70.5
+    },
+    {
+     "producer": "P-013",
+     "name": "Chiara Silva",
+     "tier": "VIP",
+     "score": 69.2
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3103",
+   "top": [
+    {
+     "producer": "P-015",
+     "name": "Yuki Tanaka",
+     "tier": "VIP",
+     "score": 74.1
+    },
+    {
+     "producer": "P-017",
+     "name": "Marta Fischer",
+     "tier": "VIP",
+     "score": 73.3
+    },
+    {
+     "producer": "P-018",
+     "name": "Ravi Nowak",
+     "tier": "Tier 1",
+     "score": 70.3
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3104",
+   "top": [
+    {
+     "producer": "P-004",
+     "name": "Hana Rao",
+     "tier": "VIP",
+     "score": 82.3
+    },
+    {
+     "producer": "P-001",
+     "name": "Mateo Mehta",
+     "tier": "VIP",
+     "score": 77.5
+    },
+    {
+     "producer": "P-005",
+     "name": "Bruno Costa",
+     "tier": "Tier 1",
+     "score": 68.5
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3105",
+   "top": [
+    {
+     "producer": "P-033",
+     "name": "Ji-woo Berg",
+     "tier": "VIP",
+     "score": 74.8
+    },
+    {
+     "producer": "P-032",
+     "name": "Felix Alves",
+     "tier": "Tier 2",
+     "score": 64.1
+    },
+    {
+     "producer": "P-035",
+     "name": "Paolo Costa",
+     "tier": "Bench",
+     "score": 59.5
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3106",
+   "top": []
+  },
+  {
+   "id": "PRJ-3107",
+   "top": [
+    {
+     "producer": "P-061",
+     "name": "Ingrid Mehta",
+     "tier": "VIP",
+     "score": 86.1
+    },
+    {
+     "producer": "P-060",
+     "name": "Daan Byrne",
+     "tier": "Tier 1",
+     "score": 76.3
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3108",
+   "top": [
+    {
+     "producer": "P-030",
+     "name": "Omar Byrne",
+     "tier": "Tier 2",
+     "score": 59.6
+    },
+    {
+     "producer": "P-028",
+     "name": "Priya Laurent",
+     "tier": "Tier 2",
+     "score": 58.9
+    },
+    {
+     "producer": "P-029",
+     "name": "Lena Ferreira",
+     "tier": "Bench",
+     "score": 54.8
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3109",
+   "top": []
+  },
+  {
+   "id": "PRJ-3110",
+   "top": [
+    {
+     "producer": "P-015",
+     "name": "Yuki Tanaka",
+     "tier": "VIP",
+     "score": 88.7
+    },
+    {
+     "producer": "P-017",
+     "name": "Marta Fischer",
+     "tier": "VIP",
+     "score": 87.7
+    },
+    {
+     "producer": "P-018",
+     "name": "Ravi Nowak",
+     "tier": "Tier 1",
+     "score": 74.4
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3111",
+   "top": [
+    {
+     "producer": "P-020",
+     "name": "Daan de Vries",
+     "tier": "Bench",
+     "score": 81.5
+    },
+    {
+     "producer": "P-015",
+     "name": "Yuki Tanaka",
+     "tier": "VIP",
+     "score": 79.1
+    },
+    {
+     "producer": "P-019",
+     "name": "Noor Romano",
+     "tier": "Bench",
+     "score": 79.1
+    }
+   ]
+  },
+  {
+   "id": "PRJ-3112",
+   "top": [
+    {
+     "producer": "P-029",
+     "name": "Lena Ferreira",
+     "tier": "Bench",
+     "score": 82.0
+    },
+    {
+     "producer": "P-031",
+     "name": "Beatriz Mehta",
+     "tier": "Bench",
+     "score": 80.9
+    },
+    {
+     "producer": "P-030",
+     "name": "Omar Byrne",
+     "tier": "Tier 2",
+     "score": 77.4
+    }
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "id": "P-001",
+   "reliability": 0.886,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-002",
+   "reliability": 0.787,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-003",
+   "reliability": 0.866,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-004",
+   "reliability": 0.935,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-005",
+   "reliability": 0.88,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-006",
+   "reliability": 0.802,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-007",
+   "reliability": 0.891,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-008",
+   "reliability": 0.756,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-009",
+   "reliability": 0.801,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-010",
+   "reliability": 0.797,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-011",
+   "reliability": 0.882,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-012",
+   "reliability": 0.91,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-013",
+   "reliability": 0.916,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-014",
+   "reliability": 0.759,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-015",
+   "reliability": 0.919,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-016",
+   "reliability": 0.825,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-017",
+   "reliability": 0.908,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-018",
+   "reliability": 0.897,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-019",
+   "reliability": 0.796,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-020",
+   "reliability": 0.826,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-021",
+   "reliability": 0.775,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-022",
+   "reliability": 0.865,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-023",
+   "reliability": 0.958,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-024",
+   "reliability": 0.939,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-025",
+   "reliability": 0.877,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-026",
+   "reliability": 0.795,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-027",
+   "reliability": 0.718,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-028",
+   "reliability": 0.836,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-029",
+   "reliability": 0.786,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-030",
+   "reliability": 0.785,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-031",
+   "reliability": 0.748,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-032",
+   "reliability": 0.866,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-033",
+   "reliability": 0.896,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-034",
+   "reliability": 0.81,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-035",
+   "reliability": 0.79,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-036",
+   "reliability": 0.895,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-037",
+   "reliability": 0.804,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-038",
+   "reliability": 0.871,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-039",
+   "reliability": 0.766,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-040",
+   "reliability": 0.941,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-041",
+   "reliability": 0.887,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-042",
+   "reliability": 0.896,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-043",
+   "reliability": 0.736,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-044",
+   "reliability": 0.766,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-045",
+   "reliability": 0.802,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-046",
+   "reliability": 0.848,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-047",
+   "reliability": 0.738,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-048",
+   "reliability": 0.744,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-049",
+   "reliability": 0.837,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-050",
+   "reliability": 0.9,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-051",
+   "reliability": 0.755,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-052",
+   "reliability": 0.765,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-053",
+   "reliability": 0.912,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-054",
+   "reliability": 0.846,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-055",
+   "reliability": 0.713,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-056",
+   "reliability": 0.925,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-057",
+   "reliability": 0.806,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-058",
+   "reliability": 0.768,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-059",
+   "reliability": 0.73,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-060",
+   "reliability": 0.871,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-061",
+   "reliability": 0.913,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-062",
+   "reliability": 0.689,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-063",
+   "reliability": 0.791,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-064",
+   "reliability": 0.851,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-065",
+   "reliability": 0.824,
+   "tier": "Tier 2"
+  },
+  {
+   "id": "P-066",
+   "reliability": 0.868,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-067",
+   "reliability": 0.879,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-068",
+   "reliability": 0.86,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-069",
+   "reliability": 0.788,
+   "tier": "Bench"
+  },
+  {
+   "id": "P-070",
+   "reliability": 0.931,
+   "tier": "VIP"
+  },
+  {
+   "id": "P-071",
+   "reliability": 0.893,
+   "tier": "Tier 1"
+  },
+  {
+   "id": "P-072",
+   "reliability": 0.727,
+   "tier": "Bench"
+  }
+ ],
+ "surge": [
+  {
+   "pair": "EN-ES",
+   "peak_utilization": 0.499,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-PT-BR",
+   "peak_utilization": 0.782,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "watch"
+  },
+  {
+   "pair": "EN-DE",
+   "peak_utilization": 0.831,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "watch"
+  },
+  {
+   "pair": "EN-FR",
+   "peak_utilization": 0.548,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-IT",
+   "peak_utilization": 0.443,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-JA",
+   "peak_utilization": 0.742,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-PL",
+   "peak_utilization": 0.515,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-HI",
+   "peak_utilization": 0.552,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-KO",
+   "peak_utilization": 0.483,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-ZH",
+   "peak_utilization": 0.548,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-AR",
+   "peak_utilization": 0.446,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-NL",
+   "peak_utilization": 0.546,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-TR",
+   "peak_utilization": 0.644,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "EN-SV",
+   "peak_utilization": 0.491,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "ES-EN",
+   "peak_utilization": 0.486,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  },
+  {
+   "pair": "DE-EN",
+   "peak_utilization": 0.483,
+   "days_over": 0,
+   "deficit_minutes": 0,
+   "status": "ok"
+  }
+ ],
+ "backtest": [
+  {
+   "jobs": 2532,
+   "auto_rate": 0.7295,
+   "review_rate": 0.2227,
+   "redispatch_rate": 0.0478,
+   "escaped_defects": 18,
+   "escape_rate_per_1k": 9.75,
+   "caught_defects": 203,
+   "human_qc_hours": 168.8,
+   "baseline_qc_hours": 2489.8,
+   "hours_saved_pct": 0.9322
+  },
+  {
+   "jobs": 2532,
+   "auto_rate": 0.8724,
+   "review_rate": 0.0679,
+   "redispatch_rate": 0.0596,
+   "escaped_defects": 35,
+   "escape_rate_per_1k": 15.84,
+   "caught_defects": 186,
+   "human_qc_hours": 52.2,
+   "baseline_qc_hours": 2489.8,
+   "hours_saved_pct": 0.979
+  },
+  {
+   "jobs": 2532,
+   "auto_rate": 0.4206,
+   "review_rate": 0.5585,
+   "redispatch_rate": 0.0209,
+   "escaped_defects": 5,
+   "escape_rate_per_1k": 4.69,
+   "caught_defects": 216,
+   "human_qc_hours": 411.7,
+   "baseline_qc_hours": 2489.8,
+   "hours_saved_pct": 0.8346
+  }
+ ],
+ "defects": [
+  {
+   "pattern": "PAT-ACR",
+   "name": "Tech acronyms read as words",
+   "category": "pronunciation",
+   "flags": 14,
+   "projects": 8,
+   "minutes": 765,
+   "clients": [
+    "Atlas Learning",
+    "Headspace",
+    "Northlight Audiobooks",
+    "RTÉ",
+    "Storytel"
+   ]
+  },
+  {
+   "pattern": "PAT-MED",
+   "name": "Medical terminology",
+   "category": "pronunciation",
+   "flags": 10,
+   "projects": 6,
+   "minutes": 635,
+   "clients": [
+    "Coastline Docs",
+    "Headspace",
+    "Northlight Audiobooks",
+    "RTÉ",
+    "Storytel"
+   ]
+  },
+  {
+   "pattern": "PAT-BRD",
+   "name": "Brand & proper names",
+   "category": "pronunciation",
+   "flags": 9,
+   "projects": 7,
+   "minutes": 742,
+   "clients": [
+    "Atlas Learning",
+    "Coastline Docs",
+    "Headspace",
+    "Lex Fridman Podcast",
+    "RTÉ",
+    "Storytel"
+   ]
+  },
+  {
+   "pattern": "PAT-LUF",
+   "name": "Loudness out of spec",
+   "category": "technical",
+   "flags": 9,
+   "projects": 7,
+   "minutes": 518,
+   "clients": [
+    "Atlas Learning",
+    "Coastline Docs",
+    "Headspace",
+    "Kinetic Kids TV",
+    "Storytel"
+   ]
+  },
+  {
+   "pattern": "PAT-LSD",
+   "name": "Lip-sync drift on fast cuts",
+   "category": "timing",
+   "flags": 7,
+   "projects": 3,
+   "minutes": 242,
+   "clients": [
+    "Kinetic Kids TV",
+    "Lex Fridman Podcast",
+    "Mediaset"
+   ]
+  },
+  {
+   "pattern": "PAT-NUM",
+   "name": "Numerals, dates & currency",
+   "category": "linguistic",
+   "flags": 4,
+   "projects": 4,
+   "minutes": 233,
+   "clients": [
+    "Atlas Learning",
+    "Coastline Docs",
+    "Headspace",
+    "RTÉ"
+   ]
+  },
+  {
+   "pattern": "PAT-PRS",
+   "name": "Flat prosody on emotional beats",
+   "category": "prosody",
+   "flags": 3,
+   "projects": 3,
+   "minutes": 192,
+   "clients": [
+    "Headspace",
+    "Kinetic Kids TV"
+   ]
+  }
+ ],
+ "pricing": [
+  {
+   "base": {
+    "pair": "EN-JA",
+    "uplift": 0.0,
+    "rush_tat_h": 48.0,
+    "rush_served": 0.0,
+    "rush_minutes": 0,
+    "revenue": 29025,
+    "cost": 12134,
+    "profit": 16892,
+    "net_margin": 0.582,
+    "rush_fees": 2
+   },
+   "scenario": {
+    "pair": "EN-JA",
+    "uplift": 0.0,
+    "rush_tat_h": 48.0,
+    "rush_served": 0.0,
+    "rush_minutes": 0,
+    "revenue": 29025,
+    "cost": 12134,
+    "profit": 16892,
+    "net_margin": 0.582,
+    "rush_fees": 2
+   },
+   "rush_fees_unlocked": 0,
+   "profit_delta": 0
+  },
+  {
+   "base": {
+    "pair": "EN-JA",
+    "uplift": 0.0,
+    "rush_tat_h": 48.0,
+    "rush_served": 0.0,
+    "rush_minutes": 0,
+    "revenue": 29025,
+    "cost": 12134,
+    "profit": 16892,
+    "net_margin": 0.582,
+    "rush_fees": 2
+   },
+   "scenario": {
+    "pair": "EN-JA",
+    "uplift": 0.1,
+    "rush_tat_h": 31.2,
+    "rush_served": 0.083,
+    "rush_minutes": 122,
+    "revenue": 30902,
+    "cost": 12722,
+    "profit": 18180,
+    "net_margin": 0.5883,
+    "rush_fees": 585
+   },
+   "rush_fees_unlocked": 583,
+   "profit_delta": 1288
+  },
+  {
+   "base": {
+    "pair": "EN-JA",
+    "uplift": 0.0,
+    "rush_tat_h": 48.0,
+    "rush_served": 0.0,
+    "rush_minutes": 0,
+    "revenue": 29025,
+    "cost": 12134,
+    "profit": 16892,
+    "net_margin": 0.582,
+    "rush_fees": 2
+   },
+   "scenario": {
+    "pair": "EN-JA",
+    "uplift": 0.18,
+    "rush_tat_h": 22.1,
+    "rush_served": 0.653,
+    "rush_minutes": 956,
+    "revenue": 43817,
+    "cost": 17071,
+    "profit": 26746,
+    "net_margin": 0.6104,
+    "rush_fees": 4593
+   },
+   "rush_fees_unlocked": 4591,
+   "profit_delta": 9854
+  },
+  {
+   "base": {
+    "pair": "EN-JA",
+    "uplift": 0.0,
+    "rush_tat_h": 48.0,
+    "rush_served": 0.0,
+    "rush_minutes": 0,
+    "revenue": 29025,
+    "cost": 12134,
+    "profit": 16892,
+    "net_margin": 0.582,
+    "rush_fees": 2
+   },
+   "scenario": {
+    "pair": "EN-JA",
+    "uplift": 0.3,
+    "rush_tat_h": 13.2,
+    "rush_served": 0.973,
+    "rush_minutes": 1424,
+    "revenue": 51071,
+    "cost": 20160,
+    "profit": 30911,
+    "net_margin": 0.6052,
+    "rush_fees": 6844
+   },
+   "rush_fees_unlocked": 6842,
+   "profit_delta": 14019
+  }
+ ]
+}
