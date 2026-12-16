@@ -6,7 +6,7 @@ Built by Paul Fanning as a work sample for the Marketplace Operations role at El
 > Independent prototype. Not an ElevenLabs product and not affiliated with ElevenLabs.
 > **All data is fictional.** Client names are used for illustration only.
 
-**Live demo:** _link added on deploy_
+**Live demo:** https://pfanning467-png.github.io/productions-os/
 
 ---
 
