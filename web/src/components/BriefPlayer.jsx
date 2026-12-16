@@ -18,10 +18,11 @@ export default function BriefPlayer() {
 
   // Use the real ElevenLabs render if it has been generated (ops/brief/generate_brief.py).
   useEffect(() => {
-    fetch(`${base}brief/alignment.json`)
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
+    // The single-file build (scripts/singlefile.mjs) embeds both files in window.__BRIEF.
+    const embedded = typeof window !== 'undefined' && window.__BRIEF;
+    (embedded ? Promise.resolve(embedded.alignment) : fetch(`${base}brief/alignment.json`).then((r) => (r.ok ? r.json() : Promise.reject())))
       .then((al) => {
-        const a = new Audio(`${base}brief/morning-brief.mp3`);
+        const a = new Audio(embedded ? embedded.audio : `${base}brief/morning-brief.mp3`);
         a.preload = 'auto';
         a.onended = () => { setPlaying(false); setT(0); };
         audio.current = a;

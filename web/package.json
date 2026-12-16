@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:single": "vite build && node scripts/singlefile.mjs",
     "preview": "vite preview",
     "test:parity": "node scripts/parity.mjs",
     "test:brief": "node scripts/check-brief.mjs",
