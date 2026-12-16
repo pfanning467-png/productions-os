@@ -85,7 +85,7 @@ export default function BriefPlayer() {
           <span className="brief-title">{playing ? 'Playing' : 'Play'} Morning Ops Brief</span>
           <span className="faint num" style={{ fontSize: 12.5 }}>{ts(t)} / {ts(duration)}</span>
           <span className="pill neutral" title={hasAudio ? 'Rendered with ElevenLabs Text to Speech (voice: Daniel, model: Eleven v4). Transcript timing aligned to the audio.' : 'Audio not generated yet; simulated timing'}>
-            {hasAudio ? 'Voiced with ElevenLabs · Daniel · Eleven v4' : 'Simulated voice timing'}
+            {hasAudio ? 'AI voice · Daniel · v4' : 'Simulated voice timing'}
           </span>
           <div className="wave" onClick={seek} role="slider" aria-label="Seek" aria-valuemin={0} aria-valuemax={Math.round(duration)} aria-valuenow={Math.round(t)}>
             {amps.map((a, i) => (

@@ -62,8 +62,8 @@ export default function App() {
     <>
       <div className="sandbox-banner">
         <span className="dot" />
-        <span><strong>Interactive Marketplace Ops prototype</strong>, built by Paul Fanning for ElevenLabs Productions.</span>
-        <span>Independent work sample, not an ElevenLabs product. All data is fictional.</span>
+        <span><strong>Interactive Marketplace Ops prototype</strong>, built by Paul Fanning as a job-application work sample.</span>
+        <span>Not an official product of any company. All data is fictional.</span>
       </div>
       <header className="header">
         <div className="brand">
