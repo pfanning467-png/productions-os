@@ -111,12 +111,12 @@ export default function Economics({ state }) {
         <div>
           <div className="eyebrow">Layer 3 · Margin optimisation</div>
           <h1>Unit Economics &amp; Dynamic Pricing</h1>
-          <p>The marketplace lives on the spread between client price and producer payout per finished minute. Review and rework costs come live from the routing policy in Layer 4.</p>
+          <p>The spread between client price and producer payout, per finished minute.</p>
         </div>
         <div className="seg">{TYPES.map((t) => <button key={t} className={ctype === t ? 'on' : ''} onClick={() => setCtype(t)}>{t}</button>)}</div>
       </div>
 
-      <div className="tiles">
+      <div className="tiles" style={{ "--tiles": 4 }}>
         <Tile icon="euro" label={`Client price / min · ${wfPair}`} value={eur(wf[0].value, 2)} delta={ctype} />
         <Tile icon="euro" label="Contribution / min" value={eur(wf[5].value, 2)} delta={`${pct(margin, 1)} gross margin`} dir="up" />
         <Tile icon="eye" label="Human review rate (live policy)" value={pct(rr, 1)} delta={`Costs ${eur(wf[3].value * -1, 2)}/min vs ${eur((E.FULL_REVIEW_MIN_PER_FINISHED_MIN * E.REVIEWER_COST_PER_HOUR) / 60, 2)} for a full human listen`} />
@@ -128,7 +128,7 @@ export default function Economics({ state }) {
           <div className="card-h">
             <div>
               <h3 className="card-t">Gross margin waterfall per finished minute</h3>
-              <p className="card-s">Revenue, minus AI compute, producer payout, targeted human QC and rework.</p>
+              <p className="card-s">Per finished minute. Review and rework costs follow the live routing policy.</p>
             </div>
             <select value={wfPair} onChange={(e) => setWfPair(e.target.value)} aria-label="Language pair">
               {DATA.pairs.map((p) => <option key={p.pair} value={p.pair}>{p.label}</option>)}
@@ -166,7 +166,7 @@ export default function Economics({ state }) {
         <div className="card-h">
           <div>
             <h3 className="card-t">What-if: rush payout &amp; dispatch simulator</h3>
-            <p className="card-s">Paying producers more for rush work pulls bench capacity forward and shortens turnaround. Enterprise rush buyers need about 24 hours, so faster turnaround wins rush fees.</p>
+            <p className="card-s">Pay more for rush work, cut turnaround, win enterprise rush fees.<span className="info" title="Higher rush payouts pull bench capacity forward and shorten turnaround. Enterprise rush buyers need about 24 hours, so faster turnaround wins more rush work.">i</span></p>
           </div>
           <select value={simPair} onChange={(e) => setSimPair(e.target.value)} aria-label="Simulator pair">
             {DATA.pairs.map((p) => <option key={p.pair} value={p.pair}>{p.label}</option>)}

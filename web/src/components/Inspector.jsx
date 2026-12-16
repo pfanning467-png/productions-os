@@ -23,7 +23,7 @@ function Waveform({ project, selected, onSelect, playhead }) {
     // shade flagged regions
     for (const f of project.flags) {
       const x = (f.t / dur) * w;
-      g.fillStyle = 'rgba(241,138,89,0.10)';
+      g.fillStyle = 'rgba(241,138,89,0.16)';
       g.fillRect(x - 10, 0, 20, h);
     }
     for (let i = 0; i < n; i++) {
@@ -33,7 +33,7 @@ function Waveform({ project, selected, onSelect, playhead }) {
       const a = pause ? 0.04 : env * (0.45 + r() * 0.55);
       const x = i * 3;
       const t = (x / w) * dur;
-      g.fillStyle = playhead != null && t <= playhead ? '#efefef' : '#4a4a4a';
+      g.fillStyle = playhead != null && t <= playhead ? '#0b0b0b' : '#cfcbc5';
       const bh = a * (h - 8);
       g.fillRect(x, (h - bh) / 2, 2, bh);
     }

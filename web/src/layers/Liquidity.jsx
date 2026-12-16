@@ -4,10 +4,10 @@ import { DAYS, pct, int } from '../lib/format.js';
 import { DATA } from '../lib/store.js';
 import * as E from '../lib/engine.js';
 
-// Sequential blue ramp (dark-mode chart steps): low utilisation recedes, high reads strong.
-const RAMP = ['#16263a', '#173459', '#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7'];
+// Sequential blue ramp, light to dark: low utilisation recedes, high reads strong.
+const RAMP = ['#e8f1fd', '#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
 const rampColor = (u) => RAMP[Math.max(0, Math.min(RAMP.length - 1, Math.floor(((u - 0.5) / 0.55) * RAMP.length)))];
-const inkOn = (u) => (u > 0.95 ? '#0b0b0b' : '#efefef');
+const inkOn = (u) => (u > 0.85 ? '#ffffff' : '#0b0b0b');
 
 function DemandChart({ pair, actions }) {
   const tip = useTip();
@@ -73,10 +73,10 @@ export default function Liquidity({ state, dispatch, focusPair, setFocusPair }) 
         <div>
           <div className="eyebrow">Layer 2 · Freelancer marketplace</div>
           <h1>Dynamic Supply &amp; Talent Liquidity</h1>
-          <p>Producers treated as live grid capacity. Seven-day demand forecast against active capacity per language pair, with one-click levers when a pair runs hot.</p>
+          <p>Freelancer capacity treated like live grid capacity, with levers when a pair runs hot.</p>
         </div>
       </div>
-      <div className="tiles">
+      <div className="tiles" style={{ "--tiles": 4 }}>
         <Tile icon="users" label="Active producers" value={state.producers.filter((p) => p.tier !== 'Bench').length} delta={`${bench.length} on the bench`} />
         <Tile icon="alert" label="Pairs over 85% utilisation" value={deficits.length} delta={deficits.map((p) => p.pair).join(', ') || 'All clear'} dir={deficits.length ? 'down' : 'up'} />
         <Tile icon="clock" label="7-day minute deficit" value={int(totalDeficit)} delta="Finished minutes above the surge line" dir={totalDeficit ? 'down' : 'up'} />
@@ -88,7 +88,7 @@ export default function Liquidity({ state, dispatch, focusPair, setFocusPair }) 
           <div className="card-h">
             <div>
               <h3 className="card-t">Language-pair capacity heatmap</h3>
-              <p className="card-s">Forecast utilisation (demand ÷ capacity) for the next seven days. Outlined cells are past the 85% surge line. Click a pair to act.</p>
+              <p className="card-s">7-day forecast of demand ÷ capacity. Click a pair to act.</p>
             </div>
             <div className="legend">
               <span>50%<span className="ramp">{RAMP.map((c) => <span key={c} style={{ background: c }} />)}</span>110%</span>
@@ -112,7 +112,7 @@ export default function Liquidity({ state, dispatch, focusPair, setFocusPair }) 
                       {v > E.SURGE_AT ? pct(v) : ''}
                     </div>
                   )),
-                  <div key={p.pair + 's'} style={{ display: 'grid', placeItems: 'center' }}><StatusPill status={status[p.pair].status} /></div>,
+                  <div key={p.pair + 's'} style={{ display: 'grid', placeItems: 'center' }}>{status[p.pair].status !== 'ok' ? <StatusPill status={status[p.pair].status} /> : <span className="faint" style={{ fontSize: 12 }}>OK</span>}</div>,
                 ];
               })}
             </div>
@@ -168,7 +168,7 @@ export default function Liquidity({ state, dispatch, focusPair, setFocusPair }) 
         <div className="card-h">
           <div>
             <h3 className="card-t">Producer telemetry &amp; auto-tiering</h3>
-            <p className="card-s">Reliability = 50% first-pass QC approval + 30% on-time delivery + 20% turnaround speed. VIP needs ≥ 0.90 and 25+ jobs in 30 days, and only VIP and Tier 1 producers are matched to enterprise accounts.</p>
+            <p className="card-s">Tiers follow performance automatically.<span className="info" title="Reliability = 50% first-pass QC approval + 30% on-time delivery + 20% turnaround speed. VIP needs 0.90+ and 25+ jobs in 30 days. Only VIP and Tier 1 producers are matched to enterprise accounts.">i</span></p>
           </div>
           <div className="row">
             <select value={pairFilter} onChange={(e) => setPairFilter(e.target.value)} aria-label="Filter by pair">

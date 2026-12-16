@@ -43,16 +43,16 @@ export default function App() {
   const top = [...openReviews].sort((a, b) => (b.enterprise - a.enterprise) || (a.due_in_min - b.due_in_min))[0];
   if (top) {
     const f = top.flags.find((x) => x.pattern === 'PAT-LSD') || top.flags[0];
-    queue.push({ k: 'review', t: `Review ${top.client}: ${top.title}`, s: `${f ? `${E_issue(f.pattern)} at ${ts(f.t)} · ` : ''}SLA ${hm(top.due_in_min - elapsed)}`, icon: 'eye', go: () => { goto('radar'); setInspect(top.id); } });
+    queue.push({ k: 'review', t: `Review: ${top.title}`, s: `${f ? `${E_issue(f.pattern)} at ${ts(f.t)} · ` : ''}SLA ${hm(top.due_in_min - elapsed)}`, icon: 'eye', go: () => { goto('radar'); setInspect(top.id); } });
   }
-  deficitPairs.slice(0, 2).forEach((p) => {
-    const st = E.surgeStatus(p, state.pairActions[p.pair] || []);
-    queue.push({ k: `surge-${p.pair}`, t: `${p.label}: capacity deficit`, s: `Peak ${pct(st.peak_utilization)} · ${st.deficit_minutes} min short · approve bench invite`, icon: 'alert', go: () => { goto('liquidity'); setFocusPair(p.pair); } });
-  });
+  if (deficitPairs.length) {
+    const worst = [...deficitPairs].sort((a, b) => E.surgeStatus(b, state.pairActions[b.pair] || []).peak_utilization - E.surgeStatus(a, state.pairActions[a.pair] || []).peak_utilization)[0];
+    queue.push({ k: 'surge', t: `${deficitPairs.length} language pairs over capacity`, s: `${deficitPairs.map((p) => p.pair).join(', ')} · approve bench invites`, icon: 'alert', go: () => { goto('liquidity'); setFocusPair(worst.pair); } });
+  }
   if (defects[0]) queue.push({ k: 'lex', t: `Push lexicon: ${defects[0].name}`, s: `${defects[0].flags} flags across ${defects[0].projects} projects`, icon: 'book', go: () => goto('radar') });
-  if (pendingTiers) queue.push({ k: 'tier', t: `Approve ${pendingTiers} auto-tier changes`, s: 'Promotions feed enterprise VIP pool', icon: 'up', go: () => goto('liquidity') });
+  if (pendingTiers) queue.push({ k: 'tier', t: `Approve ${pendingTiers} tier changes`, s: 'From freelancer performance data', icon: 'up', go: () => goto('liquidity') });
   const ja = E.compare(PAIR['EN-JA'], 0.18, 0.35);
-  queue.push({ k: 'price', t: 'Japanese rush lane: +18% payout', s: `TAT ${ja.base.rush_tat_h}h → ${ja.scenario.rush_tat_h}h · ${eurK(ja.profit_delta)}/mo contribution`, icon: 'euro', go: () => goto('economics') });
+  queue.push({ k: 'price', t: 'Japanese rush pricing: +18% payout', s: `Turnaround ${ja.base.rush_tat_h}h → ${ja.scenario.rush_tat_h}h · +${eurK(ja.profit_delta)}/mo`, icon: 'euro', go: () => goto('economics') });
 
   const badges = { radar: openReviews.length, liquidity: deficitPairs.length };
   const project = inspect ? view.find((p) => p.id === inspect) : null;
@@ -68,7 +68,7 @@ export default function App() {
       <header className="header">
         <div className="brand">
           <div className="brand-mark" aria-hidden>
-            <svg width="16" height="16" viewBox="0 0 16 16"><g fill="#0b0b0b"><rect x="1" y="6" width="2" height="4" rx="1" /><rect x="4.5" y="3" width="2" height="10" rx="1" /><rect x="8" y="1" width="2" height="14" rx="1" /><rect x="11.5" y="4.5" width="2" height="7" rx="1" /></g></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16"><g fill="#ffffff"><rect x="1" y="6" width="2" height="4" rx="1" /><rect x="4.5" y="3" width="2" height="10" rx="1" /><rect x="8" y="1" width="2" height="14" rx="1" /><rect x="11.5" y="4.5" width="2" height="7" rx="1" /></g></svg>
           </div>
           <div><div className="brand-name">Productions OS</div><div className="brand-sub">Marketplace operations control room</div></div>
         </div>

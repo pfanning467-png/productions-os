@@ -13,7 +13,7 @@ function DefectTracker({ projects, fixed, dispatch }) {
       <div className="card-h">
         <div>
           <h3 className="card-t">Root-cause defect tracker</h3>
-          <p className="card-s">QC flags grouped by pattern, so one fix prevents the error everywhere instead of being patched project by project.</p>
+          <p className="card-s">Fix the pattern once, everywhere.</p>
         </div>
       </div>
       {clusters.map((c) => {
@@ -48,6 +48,7 @@ function DefectTracker({ projects, fixed, dispatch }) {
 
 export default function SlaRadar({ view, state, dispatch, elapsed, openInspector }) {
   const [showAuto, setShowAuto] = useState(false);
+  const [allEx, setAllEx] = useState(false);
   const th = state.th;
   const inQc = view.filter((p) => p.stage === 'qc');
   const lanes = { auto_deliver: 0, human_review: 0, redispatch: 0, approved: 0, redispatched: 0 };
@@ -72,11 +73,11 @@ export default function SlaRadar({ view, state, dispatch, elapsed, openInspector
         <div>
           <div className="eyebrow">Layer 1 · Delivery &amp; quality control</div>
           <h1>Live Production &amp; SLA Radar</h1>
-          <p>A master control room for every dub, audiobook and voice clone in flight. Green runs itself; only exceptions reach a human.</p>
+          <p>Green runs itself. Only exceptions reach a human.</p>
         </div>
       </div>
 
-      <div className="tiles">
+      <div className="tiles" style={{ "--tiles": 5 }}>
         <Tile icon="radar" label="Scored by pre-air QC" value={total} delta={`${view.length} active projects`} />
         <Tile icon="check" label="Auto-delivered, no human touch" value={pct((lanes.auto_deliver + lanes.approved) / total)} delta={`${int(minutesAuto)} finished min`} dir="up" />
         <Tile icon="eye" label="Open human reviews" value={open.filter((p) => p.lane === 'human_review').length} delta="Targeted, timestamped tickets" />
@@ -90,7 +91,7 @@ export default function SlaRadar({ view, state, dispatch, elapsed, openInspector
             <div className="card-h">
               <div>
                 <h3 className="card-t">AI-first pre-air QC triage</h3>
-                <p className="card-s">Every stem passes four automated acoustic and linguistic checks, then routes itself.</p>
+                <p className="card-s">Four automated checks, then each render routes itself.</p>
               </div>
             </div>
             <div className="flow">
@@ -127,7 +128,7 @@ export default function SlaRadar({ view, state, dispatch, elapsed, openInspector
             <div className="card-h">
               <div>
                 <h3 className="card-t">Exception queue</h3>
-                <p className="card-s">Enterprise accounts first, then by time to SLA. Click a row to open the waveform &amp; diff inspector.</p>
+                <p className="card-s">Enterprise first, then time to SLA. Click a row to inspect.</p>
               </div>
               <span className="pill neutral">{open.length} open</span>
             </div>
@@ -135,7 +136,7 @@ export default function SlaRadar({ view, state, dispatch, elapsed, openInspector
               <table className="tbl">
                 <thead><tr><th>Project</th><th>Pair</th><th>QC score</th><th>Main issue</th><th>Flags</th><th className="r">SLA</th><th>Route</th></tr></thead>
                 <tbody>
-                  {exceptions.map((p) => {
+                  {(allEx ? exceptions : exceptions.slice(0, 8)).map((p) => {
                     const due = p.due_in_min - elapsed;
                     return (
                       <tr key={p.id} className={`click ${p.resolution ? 'done' : ''}`} onClick={() => openInspector(p.id)}>
@@ -152,6 +153,11 @@ export default function SlaRadar({ view, state, dispatch, elapsed, openInspector
                 </tbody>
               </table>
             </div>
+            {exceptions.length > 8 && (
+              <div style={{ textAlign: 'center', marginTop: 12 }}>
+                <button className="btn sm" onClick={() => setAllEx(!allEx)}>{allEx ? 'Show fewer' : `Show all ${exceptions.length}`}</button>
+              </div>
+            )}
           </div>
 
           <div className="card">

@@ -133,7 +133,7 @@ export default function OpsCode({ state, dispatch }) {
         <div>
           <div className="eyebrow">Layer 4 · Engineering bridge</div>
           <h1>Ops-as-Code</h1>
-          <p>The rules behind every number in this dashboard, as clean Python and SQL. Tune a policy in the sandbox, back-test it on 30 days of history, then promote it to an engineering spec.</p>
+          <p>The Python and SQL behind every number. Tune a rule, back-test it, hand it to Engineering.</p>
         </div>
         <Pill tone={pOk === parity.length ? 'good' : 'critical'} icon={pOk === parity.length ? 'check' : 'alert'}>
           {pOk}/{parity.length} JS ↔ Python parity checks pass (run in your browser just now)
@@ -145,7 +145,7 @@ export default function OpsCode({ state, dispatch }) {
           <div className="card-h">
             <div>
               <h3 className="card-t">Routing policy sandbox</h3>
-              <p className="card-s">Move the thresholds and the 30-day back-test re-runs instantly: how many renders still need a human, and how many real defects would have reached a client.</p>
+              <p className="card-s">Move a threshold and the 30-day back-test re-runs instantly.</p>
             </div>
           </div>
           <div className="grid g-2" style={{ gap: 18, marginBottom: 14 }}>
@@ -182,7 +182,7 @@ export default function OpsCode({ state, dispatch }) {
             <div className="card-h">
               <div>
                 <h3 className="card-t">Ops audit trail</h3>
-                <p className="card-s">Every action taken in this session, time-stamped. Governance by default.</p>
+                <p className="card-s">Every action in this session, time-stamped.</p>
               </div>
               <button className="btn sm ghost" onClick={() => dispatch({ type: 'RESET' })}>Reset sandbox</button>
             </div>
@@ -191,7 +191,7 @@ export default function OpsCode({ state, dispatch }) {
             </div>
           </div>
           <div className="card">
-            <div className="card-h"><div><h3 className="card-t">Parity checks</h3><p className="card-s">The dashboard runs a JavaScript mirror of the Python rules so controls respond instantly. These checks prove both give identical answers.</p></div></div>
+            <div className="card-h"><div><h3 className="card-t">Parity checks</h3><p className="card-s">Browser engine vs Python engine, checked live.</p></div></div>
             <div className="row">
               <Pill tone="good" icon="check">{pOk} pass</Pill>
               {pOk < parity.length && <Pill tone="critical" icon="alert">{parity.length - pOk} fail</Pill>}
@@ -207,7 +207,7 @@ export default function OpsCode({ state, dispatch }) {
           <div className="card-h">
             <div>
               <h3 className="card-t">Dispatch logic inspector</h3>
-              <p className="card-s">Source of the rules engine, pricing model, SQL, build pipeline, tests and the ElevenLabs brief renderer.</p>
+              <p className="card-s">The source behind the dashboard.</p>
             </div>
           </div>
           <div className="filetabs">
@@ -219,7 +219,7 @@ export default function OpsCode({ state, dispatch }) {
           <div className="card-h">
             <div>
               <h3 className="card-t">SQL liquidity queries · results</h3>
-              <p className="card-s">Output of ops/sql/liquidity.sql, run against SQLite by the Python build.</p>
+              <p className="card-s">ops/sql/liquidity.sql, run on SQLite by the Python build.</p>
             </div>
             <select value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Query">
               {Object.keys(DATA.sql).map((q) => <option key={q} value={q}>{q}</option>)}
